@@ -1,0 +1,41 @@
+html,body{
+    height: 100%;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.0ILWq9uD0KK6vdS3bDZrPgHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+input[type=text]{
+    padding: 5px;
+    margin: 12px;
+    margin-left: 50px;
+}
+input[type=number]{
+    padding: 5px;
+    margin: 12px;
+    margin-left: 20px;
+}
+input[type=date]{
+    padding: 5px;
+    margin: 12px;
+    margin-left: 40px;
+}
+input[type= email]{
+    padding: 5px;
+    margin: 12px;
+    margin-left: 80px;
+}
+input[type=radio]{
+    padding: 5px;
+    margin: 12px;
+    margin-left: 10px;
+}
+input[type=button]{
+    color: gray;
+margin: 12px;
+}
